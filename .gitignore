@@ -1,0 +1,16 @@
+# AstroCrew — secrets, données et fichiers générés (jamais dans Git)
+.env
+*.env
+security.db
+astro_services.db
+*.db
+logs/
+qdrant_storage/
+donnees/
+corpus/pdf/
+*.pdf
+avatar/
+reranker_astro/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
